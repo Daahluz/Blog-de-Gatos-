@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Ronrom — Dicas e Curiosidades Felinas</title>
+    <style>
+        /* Variáveis CSS para cores */
+        :root {
+            --cor-primaria: #ff9900; /* Laranja/Amarelo aconchegante */
+            --cor-secundaria: #4b0082; /* Roxo escuro para contraste */
+            --cor-fundo: #fefcfb;
+            --cor-texto: #333;
+            --cor-clara: #ffffff;
+        }
+
+        /* Estilos Base */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* 1. Cabeçalho (Header) */
+        header {
+            background-color: var(--cor-primaria);
+            color: var(--cor-clara);
+            padding: 30px 0;
+            text-align: center;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: var(--cor-clara);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--cor-secundaria);
+        }
+
+        /* 2. Conteúdo Principal (Main Content) */
+        main {
+            padding: 40px 0;
+            display: flex;
+            gap: 30px;
+        }
+
+        .blog-posts {
+            flex: 3; /* Ocupa mais espaço */
+        }
+
+        .sidebar {
+            flex: 1; /* Ocupa menos espaço */
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            height: fit-content; /* Ajusta a altura ao conteúdo */
+        }
+
+        .sidebar h3 {
+            color: var(--cor-primaria);
+            border-bottom: 2px solid var(--cor-primaria);
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+
+        /* 3. Estilo dos Posts (Article) */
+        .post-article {
+            background-color: var(--cor-clara);
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            display: flex;
+            border-left: 8px solid var(--cor-primaria);
+        }
+
+        .post-article:hover {
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .post-image {
+            width: 30%;
+            height: auto;
+            object-fit: cover;
+        }
+
+        .post-content {
+            padding: 25px;
+            width: 70%;
+        }
+
+        .post-content h2 {
+            color: var(--cor-secundaria);
+            margin-top: 0;
+            font-size: 1.8em;
+        }
+
+        .post-meta {
+            font-size: 0.9em;
+            color: #777;
+            margin-bottom: 15px;
+        }
+
+        .post-meta span {
+            margin-right: 15px;
+        }
+
+        .read-more {
+            display: inline-block;
+            background-color: var(--cor-secundaria);
+            color: var(--cor-clara);
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+        }
+
+        .read-more:hover {
+            background-color: #6a0dad;
+        }
+        
+        /* 4. Rodapé */
+        footer {
+            background-color: var(--cor-secundaria);
+            color: #f0f0f0;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        /* Responsividade Básica (Para telas menores) */
+        @media (max-width: 768px) {
+            main {
+                flex-direction: column;
+            }
+
+            .post-article {
+                flex-direction: column;
+            }
+
+            .post-image {
+                width: 100%;
+                height: 200px;
+            }
+            
+            .post-content {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Blog Ronrom 🐈</h1>
+            <p>O melhor conteúdo para gateiros e gateiras de plantão!</p>
+            <nav>
+                <a href="#">Início</a>
+                <a href="#">Saúde Felina</a>
+                <a href="#">Comportamento</a>
+                <a href="#">Adote</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="blog-posts">
+            <article class="post-article">
+                <img class="post-image" src="https://via.placeholder.com/400x200?text=Caixa+de+Areia" alt="Gato em uma caixa de areia limpa.">
+                <div class="post-content">
+                    <h2>Guia Definitivo: Como Escolher a Areia Ideal para o seu Gato</h2>
+                    <p class="post-meta">
+                        <span>🗓️ 05/11/2025</span>
+                        <span>🏷️ Comportamento</span>
+                        <span>⏱️ 5 min de leitura</span>
+                    </p>
+                    <p>Qual a diferença entre sílica, bentonita e granulado de madeira? A escolha certa faz toda a diferença para o conforto e higiene do seu felino...</p>
+                    <a href="#" class="read-more">Leia Mais</a>
+                </div>
+            </article>
+
+            <article class="post-article">
+                <img class="post-image" src="https://via.placeholder.com/400x200?text=Gato+Brincando" alt="Gato caçando um brinquedo.">
+                <div class="post-content">
+                    <h2>Como Garantir a "Hora da Caça" para Manter seu Gato Feliz</h2>
+                    <p class="post-meta">
+                        <span>🗓️ 01/11/2025</span>
+                        <span>🏷️ Dicas</span>
+                        <span>⏱️ 7 min de leitura</span>
+                    </p>
+                    <p>Entender o instinto de caça do seu pet é crucial para prevenir estresse e problemas comportamentais. Veja as melhores brincadeiras...</p>
+                    <a href="#" class="read-more">Leia Mais</a>
+                </div>
+            </article>
+            
+            <article class="post-article">
+                <img class="post-image" src="https://via.placeholder.com/400x200?text=Alimentacao+Felina" alt="Ração de gato em um pote.">
+                <div class="post-content">
+                    <h2>A Importância da Ração Super Premium na Saúde Renal</h2>
+                    <p class="post-meta">
+                        <span>🗓️ 28/10/2025</span>
+                        <span>🏷️ Saúde</span>
+                        <span>⏱️ 10 min de leitura</span>
+                    </p>
+                    <p>Investir em alimentação de qualidade é o melhor preventivo contra doenças comuns em felinos. Entenda o porquê...</p>
+                    <a href="#" class="read-more">Leia Mais</a>
+                </div>
+            </article>
+
+        </section>
+
+        <aside class="sidebar">
+            <h3>Categorias</h3>
+            <ul>
+                <li><a href="#">Comportamento (4)</a></li>
+                <li><a href="#">Saúde Felina (8)</a></li>
+                <li><a href="#">Dicas e Reviews (12)</a></li>
+                <li><a href="#">Adoção (3)</a></li>
+            </ul>
+
+            <h3 style="margin-top: 30px;">Fique por Dentro!</h3>
+            <p>Assine nossa newsletter e receba as novidades felinas diretamente no seu e-mail.</p>
+            <form>
+                <input type="email" placeholder="Seu e-mail aqui" style="width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 5px;">
+                <button type="submit" style="width: 100%; background-color: var(--cor-secundaria); color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer;">Assinar</button>
+            </form>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Blog Ronrom. Feito com amor por gatos.</p>
+    </footer>
+
+</body>
+</html>
